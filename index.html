@@ -205,6 +205,258 @@
       border-top-left-radius: 14px;
       padding: 4px 16px 4px 14px;
     }
+
+    /* ============================================================
+       GRANDMASTER SUMMIT VIBE (Preparatory Advanced & Its Qualifier)
+       ============================================================ */
+    @keyframes summitAurora {
+      0%, 100% { background-position: 0% 50%; }
+      50%      { background-position: 100% 50%; }
+    }
+    @keyframes summitShimmer {
+      0%, 100% { box-shadow: 0 8px 0 #C4B5FD, 0 20px 38px -12px rgba(99, 102, 241, 0.34), 0 0 0 2px rgba(245, 158, 11, 0.25); }
+      50%      { box-shadow: 0 8px 0 #A78BFA, 0 24px 44px -10px rgba(139, 92, 246, 0.45), 0 0 0 3px rgba(251, 191, 36, 0.45); }
+    }
+
+    body.summit-vibe {
+      background-color: #EEF2FF;
+      background-image:
+        radial-gradient(circle at 12% 14%, rgba(129, 140, 248, 0.42) 0%, transparent 38%),
+        radial-gradient(circle at 86% 12%, rgba(251, 191, 36, 0.36) 0%, transparent 36%),
+        radial-gradient(circle at 82% 84%, rgba(192, 132, 252, 0.38) 0%, transparent 40%),
+        radial-gradient(circle at 16% 86%, rgba(56, 189, 248, 0.32) 0%, transparent 38%),
+        radial-gradient(rgba(99, 102, 241, 0.14) 1.5px, transparent 1.5px);
+      background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 26px 26px;
+    }
+    body.summit-vibe header {
+      background-color: rgba(238, 242, 255, 0.9) !important;
+      border-bottom-color: rgba(165, 180, 252, 0.85) !important;
+    }
+    body.summit-vibe #arenaBoardCard {
+      border-color: #8B5CF6 !important;
+      animation: summitShimmer 3.6s ease-in-out infinite;
+    }
+    body.summit-vibe #questionStageBox {
+      background: linear-gradient(135deg, #F5F3FF 0%, #EEF2FF 52%, #FFFBEB 100%) !important;
+      border-color: #A78BFA !important;
+    }
+    body.summit-vibe #arenaProgressCard {
+      border-color: #A5B4FC !important;
+      background-color: rgba(255, 255, 255, 0.96) !important;
+    }
+    body.summit-vibe #arenaBuddyBox {
+      border-color: #C4B5FD !important;
+      background: linear-gradient(180deg, #FFFFFF 0%, #F5F3FF 100%) !important;
+    }
+
+    /* ============================================================
+       DARK MODE (Full-App Accessible Theme + Dark Summit Vibe)
+       ============================================================ */
+    html.dark body {
+      background-color: #0D1021;
+      color: #F8FAFC;
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(245, 158, 11, 0.14) 0%, transparent 36%),
+        radial-gradient(circle at 88% 8%, rgba(56, 189, 248, 0.16) 0%, transparent 38%),
+        radial-gradient(circle at 85% 84%, rgba(168, 85, 247, 0.15) 0%, transparent 40%),
+        radial-gradient(circle at 10% 85%, rgba(99, 102, 241, 0.14) 0%, transparent 38%);
+    }
+    html.dark body.summit-vibe {
+      background-color: #080A18;
+      background-image:
+        radial-gradient(circle at 14% 14%, rgba(139, 92, 246, 0.32) 0%, transparent 42%),
+        radial-gradient(circle at 86% 12%, rgba(245, 158, 11, 0.24) 0%, transparent 38%),
+        radial-gradient(circle at 82% 86%, rgba(16, 185, 129, 0.2) 0%, transparent 42%),
+        radial-gradient(circle at 15% 84%, rgba(59, 130, 246, 0.24) 0%, transparent 40%),
+        radial-gradient(rgba(253, 224, 71, 0.16) 1.2px, transparent 1.2px);
+      background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 28px 28px;
+    }
+    html.dark header {
+      background-color: rgba(15, 20, 38, 0.9) !important;
+      border-bottom-color: rgba(71, 85, 129, 0.65) !important;
+    }
+    html.dark body.summit-vibe header {
+      background-color: rgba(15, 14, 38, 0.92) !important;
+      border-bottom-color: rgba(139, 92, 246, 0.6) !important;
+    }
+    html.dark .bg-dots {
+      background-image: radial-gradient(rgba(248, 250, 252, 0.06) 1.5px, transparent 1.5px);
+    }
+
+    html.dark .bg-white,
+    html.dark .bg-white\/95,
+    html.dark .bg-white\/90,
+    html.dark .bg-white\/80,
+    html.dark .bg-white\/60,
+    html.dark .bg-\[\#FFFBF2\],
+    html.dark .bg-\[\#FFFBF2\]\/95,
+    html.dark .bg-\[\#FFFBF2\]\/92,
+    html.dark .bg-\[\#FFF9EC\],
+    html.dark .bg-slate-50,
+    html.dark .bg-slate-100 {
+      background-color: #171D35 !important;
+    }
+    html.dark .bg-\[\#FFF9EC\],
+    html.dark .bg-\[\#FFFBF2\],
+    html.dark .bg-slate-50 {
+      background-color: #1D2542 !important;
+    }
+    html.dark .bg-amber-50,
+    html.dark .bg-amber-100,
+    html.dark .bg-orange-50 {
+      background-color: #2A2218 !important;
+    }
+    html.dark .bg-sky-50,
+    html.dark .bg-sky-100 {
+      background-color: #15263B !important;
+    }
+    html.dark .bg-indigo-50,
+    html.dark .bg-indigo-100,
+    html.dark .bg-violet-50,
+    html.dark .bg-violet-100 {
+      background-color: #211D3E !important;
+    }
+    html.dark .bg-emerald-50,
+    html.dark .bg-emerald-100,
+    html.dark .bg-emerald-200 {
+      background-color: #122B28 !important;
+    }
+    html.dark .bg-rose-50,
+    html.dark .bg-rose-100 {
+      background-color: #321824 !important;
+    }
+    html.dark .bg-amber-200 {
+      background-color: #3D2E14 !important;
+    }
+
+    html.dark .op-card {
+      background-image: linear-gradient(180deg, #1A213C 0%, #141930 100%) !important;
+      box-shadow: 0 8px 0 #0A0E1E, 0 18px 32px -12px rgba(0, 0, 0, 0.55) !important;
+    }
+    html.dark .op-card[data-op="add"] { border-color: rgba(245, 158, 11, 0.55) !important; }
+    html.dark .op-card[data-op="sub"] { border-color: rgba(56, 189, 248, 0.55) !important; }
+    html.dark .op-card[data-op="mul"] { border-color: rgba(167, 139, 250, 0.55) !important; }
+    html.dark .op-card[data-op="div"] { border-color: rgba(52, 211, 153, 0.55) !important; }
+
+    html.dark .border-amber-200,
+    html.dark .border-amber-200\/80,
+    html.dark .border-amber-200\/70,
+    html.dark .border-amber-300,
+    html.dark .border-slate-200,
+    html.dark .border-black\/5,
+    html.dark .border-indigo-200,
+    html.dark .border-sky-200,
+    html.dark .border-sky-300,
+    html.dark .border-orange-200,
+    html.dark .border-emerald-200,
+    html.dark .border-rose-200 {
+      border-color: #313B63 !important;
+    }
+    html.dark .border-emerald-300,
+    html.dark .border-emerald-400 {
+      border-color: #10B981 !important;
+    }
+    html.dark .border-rose-400 {
+      border-color: #F43F5E !important;
+    }
+    html.dark .shadow-\[0_8px_0_\#F3E8D2\,0_20px_36px_-14px_rgba\(36\,30\,56\,0\.12\)\],
+    html.dark .shadow-\[0_8px_0_\#F3E8D2\,0_18px_30px_-14px_rgba\(36\,30\,56\,0\.12\)\] {
+      box-shadow: 0 8px 0 #0B0F1F, 0 20px 36px -14px rgba(0, 0, 0, 0.6) !important;
+    }
+    html.dark .shadow-\[0_3px_0_\#FDE68A\],
+    html.dark .shadow-\[0_3px_0_\#FCD34D\],
+    html.dark .shadow-\[0_4px_0_\#FCD34D\],
+    html.dark .shadow-\[0_3px_0_\#C7D2FE\],
+    html.dark .shadow-\[0_3px_0_\#BAE6FD\],
+    html.dark .shadow-\[0_3px_0_\#FECDD3\],
+    html.dark .shadow-\[0_3px_0_\#E2E8F0\],
+    html.dark .shadow-\[0_4px_0_\#E2E8F0\] {
+      box-shadow: 0 3px 0 #0A0D1C !important;
+    }
+
+    html.dark .text-\[\#241E38\] { color: #F8FAFC !important; }
+    html.dark .text-\[\#5C5574\] { color: #B8C2E0 !important; }
+    html.dark .text-slate-600,
+    html.dark .text-slate-700 { color: #CBD5E1 !important; }
+    html.dark .text-slate-400,
+    html.dark .text-slate-500 { color: #94A3B8 !important; }
+    html.dark .text-amber-900,
+    html.dark .text-amber-950,
+    html.dark .text-amber-800,
+    html.dark .text-amber-700\/80 { color: #FDE68A !important; }
+    html.dark .text-amber-700,
+    html.dark .text-amber-900\/70 { color: #FCD34D !important; }
+    html.dark .text-orange-700,
+    html.dark .text-orange-600 { color: #FDBA74 !important; }
+    html.dark .text-indigo-900,
+    html.dark .text-indigo-950,
+    html.dark .text-indigo-600,
+    html.dark .text-indigo-700 { color: #C7D2FE !important; }
+    html.dark .text-sky-900,
+    html.dark .text-sky-950,
+    html.dark .text-sky-700,
+    html.dark .text-sky-600 { color: #BAE6FD !important; }
+    html.dark .text-emerald-900,
+    html.dark .text-emerald-950,
+    html.dark .text-emerald-800,
+    html.dark .text-emerald-700 { color: #A7F3D0 !important; }
+    html.dark .text-rose-900,
+    html.dark .text-rose-700 { color: #FECDD3 !important; }
+    html.dark .text-violet-900,
+    html.dark .text-violet-700 { color: #DDD6FE !important; }
+
+    html.dark body.summit-vibe #arenaBoardCard {
+      background-color: #141831 !important;
+      border-color: #A78BFA !important;
+      box-shadow: 0 8px 0 #090C1C, 0 22px 44px -10px rgba(139, 92, 246, 0.45), 0 0 0 2px rgba(251, 191, 36, 0.35) !important;
+    }
+    html.dark body.summit-vibe #questionStageBox {
+      background: linear-gradient(135deg, #1B183D 0%, #161E3B 55%, #272038 100%) !important;
+      border-color: #8B5CF6 !important;
+    }
+    html.dark body.summit-vibe #arenaProgressCard {
+      background-color: rgba(20, 24, 49, 0.96) !important;
+      border-color: #6366F1 !important;
+    }
+    html.dark body.summit-vibe #arenaBuddyBox {
+      background: linear-gradient(180deg, #191E3A 0%, #1F1B42 100%) !important;
+      border-color: #8B5CF6 !important;
+    }
+
+    html.dark .stage-tab-inactive,
+    html.dark .level-pill-inactive {
+      background: #1C233E;
+      color: #CBD5E1;
+      border-color: #33416B;
+      box-shadow: 0 3px 0 #0B0F1F;
+    }
+    html.dark .level-pill.is-active-foundational {
+      background: #3B2711;
+      color: #FDE68A;
+      border-color: #F59E0B;
+    }
+    html.dark .level-pill.is-active-preparatory {
+      background: #1E2554;
+      color: #C7D2FE;
+      border-color: #6366F1;
+    }
+    html.dark .speech-tail::after {
+      border-color: #171D35 transparent transparent transparent;
+    }
+    html.dark .long-div-dividend {
+      border-top-color: #F8FAFC;
+      border-left-color: #F8FAFC;
+    }
+    html.dark .bg-\[\#241E38\] {
+      background-color: #E2E8F0 !important;
+    }
+    html.dark .border-\[\#241E38\] {
+      border-color: #E2E8F0 !important;
+    }
+    html.dark input::placeholder {
+      color: #64748B;
+    }
+
   </style>
 </head>
 <body class="antialiased selection:bg-amber-200 selection:text-amber-950">
@@ -245,6 +497,11 @@
           <span class="text-amber-500 text-sm sm:text-lg leading-none">★</span>
           <span id="starCount">0</span>
         </div>
+
+        <button id="themeToggleBtn" type="button" aria-label="Toggle dark mode" class="btn-3d w-9 h-9 sm:w-11 sm:h-11 rounded-2xl bg-white border-2 border-violet-200 shadow-[0_3px_0_#DDD6FE] flex items-center justify-center text-violet-600" title="Dark Mode: Off">
+          <i data-lucide="moon" id="themeIconDark" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+          <i data-lucide="sun" id="themeIconLight" class="w-4 h-4 sm:w-5 sm:h-5 hidden text-amber-400"></i>
+        </button>
 
         <button id="soundToggleBtn" type="button" aria-label="Toggle sound effects" class="btn-3d w-9 h-9 sm:w-11 sm:h-11 rounded-2xl bg-white border-2 border-sky-200 shadow-[0_3px_0_#BAE6FD] flex items-center justify-center text-sky-600" title="Sound Effects: On">
           <i data-lucide="volume-2" id="soundIconOn" class="w-4 h-4 sm:w-5 sm:h-5"></i>
@@ -328,7 +585,7 @@
         </div>
         <div class="inline-flex items-center gap-2 self-start sm:self-auto px-3.5 py-1.5 rounded-2xl bg-white border-2 border-amber-200 shadow-[0_3px_0_#FDE68A] text-xs sm:text-sm font-extrabold text-[#241E38]">
           <span>🏆</span>
-          <span>Practice 70%+ → Qualifier 80%+ in 2:00</span>
+          <span>Practice 70%+ → Qualifier 80%+ (2:00 / 3:30)</span>
         </div>
       </div>
 
@@ -409,6 +666,11 @@
             <span id="testTypeText">Practice Test</span>
           </span>
 
+          <span id="summitVibeChip" class="hidden inline-flex items-center gap-1 px-2.5 py-1.5 rounded-2xl font-display font-bold text-xs bg-gradient-to-r from-violet-600 via-indigo-600 to-amber-500 text-white shadow-sm">
+            <span>👑</span>
+            <span id="summitVibeText">Grandmaster Summit</span>
+          </span>
+
           <!-- Choices / Keypad Toggle (Visible in Practice Test, Hidden in Qualifier Test!) -->
           <div id="inputModeToggleWrap" class="inline-flex rounded-2xl bg-white border-2 border-amber-200 p-0.5 shadow-sm text-xs font-extrabold">
             <button id="modeChoicesBtn" type="button" class="px-3 py-1.5 rounded-xl bg-amber-400 text-white transition-colors">Options</button>
@@ -427,7 +689,7 @@
     </div>
 
     <!-- 20-Question Progress Strip + Streak + Score -->
-    <div class="rounded-3xl bg-white/95 border-2 border-amber-200/80 p-3 sm:p-4 mb-4 sm:mb-5 shadow-sm">
+    <div id="arenaProgressCard" class="rounded-3xl bg-white/95 border-2 border-amber-200/80 p-3 sm:p-4 mb-4 sm:mb-5 shadow-sm">
       <div class="flex items-center justify-between gap-2 mb-2">
         <div class="flex items-center gap-2">
           <span class="font-display font-bold text-sm sm:text-base text-[#241E38]">
@@ -450,7 +712,7 @@
     <!-- Main Arena Grid -->
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 items-stretch">
       <!-- Question & Input Board -->
-      <div class="lg:col-span-8 relative rounded-[1.75rem] sm:rounded-[2rem] bg-white border-2 border-amber-200 shadow-[0_8px_0_#F3E8D2,0_18px_30px_-14px_rgba(36,30,56,0.12)] p-4 sm:p-7 flex flex-col justify-between bg-dots overflow-hidden">
+      <div id="arenaBoardCard" class="lg:col-span-8 relative rounded-[1.75rem] sm:rounded-[2rem] bg-white border-2 border-amber-200 shadow-[0_8px_0_#F3E8D2,0_18px_30px_-14px_rgba(36,30,56,0.12)] p-4 sm:p-7 flex flex-col justify-between bg-dots overflow-hidden">
         <!-- Pause Overlay -->
         <div id="pauseOverlay" class="hidden absolute inset-0 z-20 bg-[#FFFBF2]/95 backdrop-blur-md flex-col items-center justify-center p-6 text-center">
           <div class="text-5xl mb-3">☕</div>
@@ -660,7 +922,7 @@
           </div>
 
           <p class="text-[11px] font-bold text-[#5C5574] bg-[#FFF9EC] rounded-xl px-3 py-2 border border-amber-200/70">
-            ✨ Score 70%+ in Practice to unlock each Level Qualifier Test (80%+ within 2:00 to level up)!
+            ✨ Score 70%+ in Practice to unlock each Level Qualifier Test (80%+ within 2:00, or 3:30 for Preparatory Advanced)!
           </p>
         </div>
 
@@ -755,8 +1017,8 @@
           "Warm up your math brain! Get 14+ right to unlock the 2-minute Qualifier!"
         ],
         qualifier_start: [
-          "QUALIFIER TIME, {name}! Type your answers—score 80%+ within 2:00 to level up! 🏆",
-          "Let's go, Champion! 2 minutes on the clock, keyboard mode—16+ right promotes you! 🚀"
+          "QUALIFIER TIME, {name}! Type your answers—score 80%+ within {limit} to level up! 🏆",
+          "Let's go, Champion! {limit} on the clock, keyboard mode—16+ right wins the crown! 🚀"
         ],
         correct_normal: [
           "Spot on, {name}! Smooth thinking!",
@@ -803,9 +1065,21 @@
       // ============================================================
       // 2. STAGE & LEVEL LADDER
       // ============================================================
-      const QUALIFIER_LIMIT_SEC = 120; // 2 minutes = 120 seconds!
+      const QUALIFIER_LIMIT_SEC = 120; // 2:00 for standard tiers
+      const QUALIFIER_LIMIT_PREP_ADV_SEC = 210; // 3:30 for Preparatory Intermediate Qualifier & Preparatory Advanced!
       const PRACTICE_UNLOCK_PCT = 70;  // 70%+ unlocks Qualifier
-      const QUALIFIER_PASS_PCT = 80;   // 80%+ within 2:00 promotes!
+      const QUALIFIER_PASS_PCT = 80;   // 80%+ within limit promotes!
+
+      function getQualifierLimitSec(stage, level) {
+        if (stage === "preparatory" && (level === "intermediate" || level === "advanced")) {
+          return QUALIFIER_LIMIT_PREP_ADV_SEC;
+        }
+        return QUALIFIER_LIMIT_SEC;
+      }
+
+      function isSummitVibeSession(stage, level, mode) {
+        return stage === "preparatory" && (level === "advanced" || (level === "intermediate" && mode === "qualifier"));
+      }
 
       const TIER_LADDER = [
         { stage: "foundational", level: "beginner",     label: "Foundational • Beginner" },
@@ -928,7 +1202,7 @@
           profile: {
             name: "Explorer",
             buddyId: "pip",
-            soundOn: true,
+            soundOn: true, darkMode: false,
             stars: 0,
             xp: 0,
             dailyStreak: 0,
@@ -1179,7 +1453,8 @@
         idleNudged: false,
         answered: false,
         keypadVal: "",
-        timedOut: false
+        timedOut: false,
+        limitSec: QUALIFIER_LIMIT_SEC
       };
 
       function clearAdvanceTimer() {
@@ -1238,7 +1513,7 @@
 
         const totalSec = arena.totalActiveMs / 1000;
         if (arena.testMode === "qualifier") {
-          const remaining = QUALIFIER_LIMIT_SEC - totalSec;
+          const remaining = arena.limitSec - totalSec;
           el.overallTimerText.textContent = formatClock(remaining);
           if (remaining <= 20) {
             el.overallTimerPill.className = "flex items-center gap-1.5 px-3 py-1.5 rounded-2xl bg-rose-50 border-2 border-rose-400 shadow-[0_3px_0_#FDA4AF] font-display font-bold text-sm sm:text-base text-rose-900 tabular-nums";
@@ -1264,7 +1539,7 @@
       function updateTimerUI(statusText) {
         const totalSec = arena.totalActiveMs / 1000;
         if (arena.testMode === "qualifier") {
-          const rem = Math.max(0, QUALIFIER_LIMIT_SEC - totalSec);
+          const rem = Math.max(0, arena.limitSec - totalSec);
           el.overallTimerLabel.textContent = "Left";
           el.overallTimerText.textContent = formatClock(rem);
         } else {
@@ -1298,6 +1573,11 @@
         headerBuddyName: document.getElementById("headerBuddyName"),
         heroBuddyName: document.getElementById("heroBuddyName"),
         starCount: document.getElementById("starCount"),
+        themeToggleBtn: document.getElementById("themeToggleBtn"),
+        themeIconDark: document.getElementById("themeIconDark"),
+        themeIconLight: document.getElementById("themeIconLight"),
+        summitVibeChip: document.getElementById("summitVibeChip"),
+        summitVibeText: document.getElementById("summitVibeText"),
         soundToggleBtn: document.getElementById("soundToggleBtn"),
         soundIconOn: document.getElementById("soundIconOn"),
         soundIconOff: document.getElementById("soundIconOff"),
@@ -1476,6 +1756,18 @@
         }
         window.scrollTo({ top: 0, behavior: "smooth" });
         if (window.lucide) window.lucide.createIcons();
+              const summitOn = (viewName === "arena" || viewName === "summary") && isSummitVibeSession(arena.stage, arena.level, arena.testMode);
+        document.body.classList.toggle("summit-vibe", summitOn);
+      }
+
+      function applyTheme() {
+        const isDark = Boolean(appData.profile.darkMode);
+        document.documentElement.classList.toggle("dark", isDark);
+        const iconDark = document.getElementById("themeIconDark");
+        const iconLight = document.getElementById("themeIconLight");
+        if (iconDark) iconDark.classList.toggle("hidden", isDark);
+        if (iconLight) iconLight.classList.toggle("hidden", !isDark);
+        if (el.themeToggleBtn) el.themeToggleBtn.title = isDark ? "Dark Mode: On" : "Dark Mode: Off";
       }
 
       function renderHeader() {
@@ -1490,6 +1782,7 @@
         el.soundIconOn.classList.toggle("hidden", !appData.profile.soundOn);
         el.soundIconOff.classList.toggle("hidden", appData.profile.soundOn);
         el.soundToggleBtn.title = appData.profile.soundOn ? "Sound Effects: On" : "Sound Effects: Off";
+        applyTheme();
 
         el.dailyStreakText.textContent = appData.profile.dailyStreak > 0
           ? `${appData.profile.dailyStreak}-Day Streak!`
@@ -1539,16 +1832,19 @@
           const emptyStars = "☆".repeat(3 - levelObj.count);
           const pct = saved.setsCompleted > 0 ? Math.max(12, saved.bestScorePct) : 15;
           const isMaxTier = getTierIndex(saved.stage, saved.level) === TIER_LADDER.length - 1;
-          const qualReady = saved.qualifierUnlocked && !isMaxTier;
+          const limitSec = getQualifierLimitSec(saved.stage, saved.level);
+          const limitClock = formatClock(limitSec);
+          const isSummitQual = isSummitVibeSession(saved.stage, saved.level, "qualifier");
+          const qualReady = Boolean(saved.qualifierUnlocked);
 
           const statusBanner = qualReady
-            ? `<div class="rounded-2xl bg-emerald-50 border border-emerald-300 px-3 py-2 flex items-center justify-between gap-2 text-xs font-extrabold text-emerald-900">
-                 <span>🏆 Stage Qualifier Unlocked!</span>
-                 <span class="text-emerald-700">80%+ in 2:00</span>
+            ? `<div class="rounded-2xl ${isSummitQual ? "bg-violet-50 border border-violet-300 text-violet-900" : "bg-emerald-50 border border-emerald-300 text-emerald-900"} px-3 py-2 flex items-center justify-between gap-2 text-xs font-extrabold">
+                 <span>${isMaxTier ? "👑 Grandmaster Qualifier Ready!" : (isSummitQual ? "✨ Championship Qualifier Unlocked!" : "🏆 Stage Qualifier Unlocked!")}</span>
+                 <span class="${isSummitQual ? "text-violet-700" : "text-emerald-700"}">80%+ in ${limitClock}</span>
                </div>`
             : `<div class="rounded-2xl bg-white/90 border border-black/5 px-3 py-2">
                  <div class="flex items-center justify-between text-[11px] font-extrabold text-[#5C5574] mb-1">
-                   <span>${isMaxTier ? "👑 Top Level Reached!" : (saved.setsCompleted > 0 ? `Best: ${saved.bestScorePct}% • Score 70%+ to unlock Qualifier` : "Score 70%+ in Practice to unlock Qualifier")}</span>
+                   <span>${isMaxTier ? "👑 Grandmaster Summit • Score 70%+ for 3:30 Qualifier" : (saved.setsCompleted > 0 ? `Best: ${saved.bestScorePct}% • Score 70%+ to unlock ${limitClock} Qualifier` : `Score 70%+ in Practice to unlock ${limitClock} Qualifier`)}</span>
                  </div>
                  <div class="w-full h-2 rounded-full bg-slate-100 overflow-hidden">
                    <div class="h-full rounded-full ${op.theme.badgeBg} transition-all duration-500" style="width: ${pct}%;"></div>
@@ -1558,8 +1854,8 @@
           const actionButtons = qualReady
             ? `<div class="grid grid-cols-1 sm:grid-cols-5 gap-2">
                  <button type="button" data-start-op="${op.id}" data-start-mode="qualifier"
-                   class="btn-3d sm:col-span-3 py-3 px-3 rounded-2xl bg-gradient-to-r from-emerald-400 to-teal-500 border-b-4 border-teal-700 text-white font-display font-bold text-sm sm:text-base flex items-center justify-center gap-1.5 shadow-sm">
-                   <span>🏆 Qualifier (2:00)</span>
+                   class="btn-3d sm:col-span-3 py-3 px-3 rounded-2xl ${isSummitQual ? "bg-gradient-to-r from-violet-500 via-indigo-500 to-amber-500 border-b-4 border-indigo-800" : "bg-gradient-to-r from-emerald-400 to-teal-500 border-b-4 border-teal-700"} text-white font-display font-bold text-sm sm:text-base flex items-center justify-center gap-1.5 shadow-sm">
+                   <span>${isMaxTier ? "👑" : "🏆"} Qualifier (${limitClock})</span>
                  </button>
                  <button type="button" data-start-op="${op.id}" data-start-mode="practice"
                    class="btn-3d sm:col-span-2 py-3 px-3 rounded-2xl bg-white border-2 border-amber-300 shadow-[0_3px_0_#FCD34D] text-[#241E38] font-display font-bold text-sm sm:text-base flex items-center justify-center gap-1">
@@ -1691,6 +1987,9 @@
         arena.answered = false;
         arena.keypadVal = "";
         arena.timedOut = false;
+        arena.limitSec = getQualifierLimitSec(arena.stage, arena.level);
+        const limitClock = formatClock(arena.limitSec);
+        const summitSession = isSummitVibeSession(arena.stage, arena.level, mode);
 
         const buddy = BUDDIES[appData.profile.buddyId] || BUDDIES.pip;
         el.arenaOpSymbol.textContent = op.symbol;
@@ -1703,15 +2002,25 @@
         el.pauseOverlay.classList.add("hidden");
         el.pauseOverlay.classList.remove("flex");
 
-        // Configure Test Type Banner & Input Controls!
+        if (el.summitVibeChip && el.summitVibeText) {
+          el.summitVibeChip.classList.toggle("hidden", !summitSession);
+          el.summitVibeText.textContent = mode === "qualifier"
+            ? (arena.level === "advanced" ? "Grandmaster Qualifier • 3:30" : "Championship Qualifier • 3:30")
+            : "Grandmaster Summit";
+        }
+
         if (mode === "qualifier") {
-          el.testTypeBadge.className = "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-2xl font-display font-bold text-xs sm:text-sm bg-emerald-100 text-emerald-950 border-2 border-emerald-400";
-          el.testTypeBadge.firstElementChild.textContent = "🏆";
-          el.testTypeText.textContent = "Qualifier Test • Keyboard Only";
+          el.testTypeBadge.className = summitSession
+            ? "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-2xl font-display font-bold text-xs sm:text-sm bg-violet-100 text-violet-900 border-2 border-violet-400"
+            : "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-2xl font-display font-bold text-xs sm:text-sm bg-emerald-100 text-emerald-950 border-2 border-emerald-400";
+          el.testTypeBadge.firstElementChild.textContent = summitSession ? "👑" : "🏆";
+          el.testTypeText.textContent = `Qualifier Test (${limitClock}) • Keyboard Only`;
           el.inputModeToggleWrap.classList.add("hidden");
         } else {
-          el.testTypeBadge.className = "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-2xl font-display font-bold text-xs sm:text-sm bg-sky-100 text-sky-950 border-2 border-sky-300";
-          el.testTypeBadge.firstElementChild.textContent = "📘";
+          el.testTypeBadge.className = summitSession
+            ? "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-2xl font-display font-bold text-xs sm:text-sm bg-indigo-100 text-indigo-900 border-2 border-indigo-400"
+            : "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-2xl font-display font-bold text-xs sm:text-sm bg-sky-100 text-sky-950 border-2 border-sky-300";
+          el.testTypeBadge.firstElementChild.textContent = summitSession ? "✨" : "📘";
           el.testTypeText.textContent = "Practice Test • Untimed";
           el.inputModeToggleWrap.classList.remove("hidden");
         }
@@ -1719,7 +2028,7 @@
         updateInputModeUI();
         renderQDots();
         showView("arena");
-        setArenaBuddy("wave", pickDialogue(mode === "qualifier" ? "qualifier_start" : "practice_start"));
+        setArenaBuddy("wave", pickDialogue(mode === "qualifier" ? "qualifier_start" : "practice_start", { limit: limitClock }));
         loadCurrentQuestion();
       }
 
@@ -1942,11 +2251,32 @@
         let bannerClass = "p-5 sm:p-8 text-center text-white bg-gradient-to-r from-amber-400 via-orange-500 to-rose-500";
         let showOptionalPrevBtn = false;
 
+        const activeLimitSec = arena.limitSec || getQualifierLimitSec(arena.stage, arena.level);
+        const activeLimitClock = formatClock(activeLimitSec);
+        const nextLimitClock = formatClock(getQualifierLimitSec(opState.stage, opState.level));
+
         if (arena.testMode === "qualifier") {
-          const withinTime = !arena.timedOut && totalSolveSec <= QUALIFIER_LIMIT_SEC;
+          const withinTime = !arena.timedOut && totalSolveSec <= activeLimitSec;
           const passed = accuracyPct >= QUALIFIER_PASS_PCT && withinTime;
 
-          if (passed && canPromote) {
+          if (passed && !canPromote) {
+            outcome = "grandmaster_champion";
+            opState.highestClearedTier = Math.max(opState.highestClearedTier, tierIdx);
+            opState.qualifierUnlocked = false;
+            opState.lastDecision = "grandmaster_champion";
+            bonusStars = 40;
+            bannerClass = "p-5 sm:p-8 text-center text-white bg-gradient-to-r from-violet-600 via-indigo-600 to-amber-500";
+            headline = "👑 GRANDMASTER CHAMPION! Preparatory • Advanced Mastered!";
+            subline = `Unbelievable ${accuracyPct}% in ${formatClock(totalSolveSec)} (within ${activeLimitClock})!`;
+            coachTip = "You conquered the highest summit in Maths Mania! Keep sharpening your speed anytime.";
+            buddyPose = "cheer";
+            buddyQuote = pickDialogue("qualifier_promoted", { acc: accuracyPct, time: formatClock(totalSolveSec) });
+            sfxPromoteFanfare();
+            if (typeof window.confetti === "function") {
+              window.confetti({ particleCount: 130, spread: 95, origin: { y: 0.55 } });
+              setTimeout(() => window.confetti({ particleCount: 90, spread: 110, origin: { y: 0.45 } }), 300);
+            }
+          } else if (passed && canPromote) {
             outcome = "promoted";
             const nextTier = TIER_LADDER[tierIdx + 1];
             opState.highestClearedTier = Math.max(opState.highestClearedTier, tierIdx);
@@ -1989,8 +2319,8 @@
               // Earned level -> Keep SAME level & SAME difficulty! Give user optional button to step down if they wish.
               headline = arena.timedOut ? "Time's Up! Back to Practice!" : "Qualifier Not Passed Yet!";
               subline = arena.timedOut
-                ? `You solved ${rawCorrect}/20 before 2:00 ran out. You stayed right on ${STAGES[opState.stage].name} • ${LEVELS.find(l => l.id === opState.level).label}!`
-                : `You scored ${accuracyPct}% in ${formatClock(totalSolveSec)} (need 80%+ within 2:00). Stay right here and practice without a timer!`;
+                ? `You solved ${rawCorrect}/20 before ${activeLimitClock} ran out. You stayed right on ${STAGES[opState.stage].name} • ${LEVELS.find(l => l.id === opState.level).label}!`
+                : `You scored ${accuracyPct}% in ${formatClock(totalSolveSec)} (need 80%+ within ${activeLimitClock}). Stay right here and practice without a timer!`;
               coachTip = `Score 70%+ in an untimed Practice Test to re-activate the Qualifier Test.`;
               if (canGoPrev) showOptionalPrevBtn = true;
             }
@@ -2002,17 +2332,20 @@
           // PRACTICE TEST (Untimed, Options or Keyboard)
           if (accuracyPct >= PRACTICE_UNLOCK_PCT) {
             outcome = "qualifier_unlocked";
-            if (canPromote) opState.qualifierUnlocked = true;
+            opState.qualifierUnlocked = true;
             opState.lastDecision = "qualifier_unlocked";
             bonusStars = 15;
-            bannerClass = "p-5 sm:p-8 text-center text-white bg-gradient-to-r from-sky-400 via-indigo-500 to-violet-500";
-            headline = canPromote ? "🏆 Stage Qualifier Test Unlocked!" : "👑 Grandmaster Practice Complete!";
+            const isSummitNext = isSummitVibeSession(opState.stage, opState.level, "qualifier");
+            bannerClass = isSummitNext
+              ? "p-5 sm:p-8 text-center text-white bg-gradient-to-r from-violet-600 via-indigo-600 to-amber-500"
+              : "p-5 sm:p-8 text-center text-white bg-gradient-to-r from-sky-400 via-indigo-500 to-violet-500";
+            headline = canPromote
+              ? (isSummitNext ? "✨ Championship Qualifier Unlocked!" : "🏆 Stage Qualifier Test Unlocked!")
+              : "👑 Grandmaster Qualifier Unlocked!";
             subline = canPromote
-              ? `Awesome ${accuracyPct}% in Practice! Ready for the 2-minute Keyboard Qualifier Test?`
-              : `Incredible ${accuracyPct}% at the highest level—Preparatory • Advanced!`;
-            coachTip = canPromote
-              ? `In the Qualifier Test, type your answers (no options) and score 80%+ within 2:00 to level up!`
-              : `Keep sharpening your speed across all four worlds!`;
+              ? `Awesome ${accuracyPct}% in Practice! Ready for the ${nextLimitClock} Keyboard Qualifier Test?`
+              : `Incredible ${accuracyPct}% at Preparatory • Advanced! Ready for the ${nextLimitClock} Grandmaster Qualifier?`;
+            coachTip = `In the Qualifier Test, type your answers (no options) and score 80%+ within ${nextLimitClock}!`;
             buddyPose = "cheer";
             buddyQuote = pickDialogue("practice_unlocked", { acc: accuracyPct });
             sfxPromoteFanfare();
@@ -2065,14 +2398,16 @@
         el.metricAvgTime.textContent = `Avg ${avgSec}s / Q`;
         el.metricBestStreak.textContent = String(bestStreak);
         el.metricStarsEarned.textContent = `+${bonusStars + rawCorrect} ★`;
-        el.metricModeLabel.textContent = arena.testMode === "qualifier" ? "Qualifier (2:00)" : "Practice (Untimed)";
+        el.metricModeLabel.textContent = arena.testMode === "qualifier" ? `Qualifier (${activeLimitClock})` : "Practice (Untimed)";
 
         // Build Action Buttons dynamically
         const btns = [];
-        if (opState.qualifierUnlocked && getTierIndex(opState.stage, opState.level) < TIER_LADDER.length - 1) {
+        if (opState.qualifierUnlocked) {
+          const sumLimitClock = formatClock(getQualifierLimitSec(opState.stage, opState.level));
+          const isSumSummit = isSummitVibeSession(opState.stage, opState.level, "qualifier");
           btns.push(`
-            <button type="button" data-sum-action="qualifier" class="btn-3d py-3.5 px-5 rounded-2xl bg-gradient-to-r from-emerald-400 to-teal-500 text-white font-display font-bold text-base sm:text-lg border-b-4 border-teal-700 shadow-md flex items-center justify-center gap-2">
-              <span>🏆 Start 2:00 Qualifier Test</span>
+            <button type="button" data-sum-action="qualifier" class="btn-3d py-3.5 px-5 rounded-2xl ${isSumSummit ? "bg-gradient-to-r from-violet-600 via-indigo-600 to-amber-500 border-b-4 border-indigo-900" : "bg-gradient-to-r from-emerald-400 to-teal-500 border-b-4 border-teal-700"} text-white font-display font-bold text-base sm:text-lg shadow-md flex items-center justify-center gap-2">
+              <span>${isSumSummit ? "👑" : "🏆"} Start ${sumLimitClock} Qualifier Test</span>
             </button>
           `);
         } else {
@@ -2286,6 +2621,9 @@
         setTimeout(() => applyBuddySprite(el.homeBuddySprite, "wave", "anim-breathe"), 1400);
       });
       el.arenaBuddyBox.addEventListener("click", () => { sfxPop(); setArenaBuddy("cheer", pickDialogue("buddy_tap")); });
+      el.themeToggleBtn.addEventListener("click", () => {
+        appData.profile.darkMode = !appData.profile.darkMode; saveCache(); applyTheme(); sfxPop();
+      });
       el.soundToggleBtn.addEventListener("click", () => {
         appData.profile.soundOn = !appData.profile.soundOn; saveCache(); renderHeader(); if (appData.profile.soundOn) sfxPop();
       });
